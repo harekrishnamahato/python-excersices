@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TV search with fallback images</title>
+  <script src="4.js" defer></script>
+</head>
+<body>
+  <h1>TV search with fallback images</h1>
+  <form action="https://api.tvmaze.com/search/shows">
+    <label for="query">Series name</label>
+    <input id="query" name="q" type="search" required>
+    <button>Search</button>
+  </form>
+  <p id="status"></p>
+  <div id="results"></div>
+</body>
+</html>

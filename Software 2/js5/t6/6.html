@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joke search</title>
+  <script src="6.js" defer></script>
+</head>
+<body>
+  <h1>Joke search</h1>
+  <form action="https://api.chucknorris.io/jokes/search">
+    <label for="query">Search jokes</label>
+    <input id="query" name="query" type="search" required minlength="3">
+    <button>Search</button>
+  </form>
+  <p id="status"></p>
+  <div id="results"></div>
+</body>
+</html>
